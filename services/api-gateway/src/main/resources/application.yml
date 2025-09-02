@@ -1,0 +1,218 @@
+# API Gateway Configuration
+spring:
+  application:
+    name: api-gateway
+  
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+  
+  # Set application type to reactive (required for Spring Cloud Gateway)
+  main:
+    web-application-type: reactive
+  
+  # Cloud Gateway Configuration
+  cloud:
+    gateway:
+      # CORS is handled by Spring Security configuration
+      # Removing Spring Cloud Gateway CORS to avoid duplicate headers
+      
+      # Route configuration
+      routes:
+        # Identity Service routes
+        - id: identity-service-auth
+          uri: http://localhost:8093
+          predicates:
+            - Path=/api/v1/auth/**
+          filters:
+            - name: JwtAuthenticationFilter
+            - name: RewritePath
+              args:
+                regexp: "/api/v1/auth/(?<segment>.*)"
+                replacement: "/identity/api/v1/auth/${segment}"
+        
+        # Core Platform Service routes
+        - id: core-platform-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/v1/templates/**, /api/v1/business-templates/**, /api/v1/registrations/**, /api/v1/dynamic-fields/**, /api/v1/booking-units/**, /api/v1/policies/**, /api/v1/document-requirements/**, /api/v1/consent-letter-templates/**, /api/v1/service-properties/**
+          filters:
+            - name: JwtAuthenticationFilter
+            - name: RewritePath
+              args:
+                regexp: "/api/v1/(?<segment>.*)"
+                replacement: "/core-platform/api/v1/${segment}"
+            # Temporarily disabled rate limiting for development
+            # - name: RequestRateLimiter
+            #   args:
+            #     redis-rate-limiter.replenishRate: 10
+            #     redis-rate-limiter.burstCapacity: 20
+            #     redis-rate-limiter.requestedTokens: 1
+        
+        # Document Service routes (future)
+        - id: document-service
+          uri: http://localhost:8083
+          predicates:
+            - Path=/api/v1/documents/**, /api/v1/files/**
+          filters:
+            - name: JwtAuthenticationFilter
+            - name: RequestRateLimiter
+              args:
+                redis-rate-limiter.replenishRate: 5
+                redis-rate-limiter.burstCapacity: 10
+                redis-rate-limiter.requestedTokens: 1
+        
+        # Notification Service routes (future)
+        - id: notification-service
+          uri: http://localhost:8084
+          predicates:
+            - Path=/api/v1/notifications/**, /api/v1/messages/**
+          filters:
+            - name: JwtAuthenticationFilter
+        
+        # Health check routes (no authentication required)
+        - id: health-checks
+          uri: http://localhost:8081
+          predicates:
+            - Path=/actuator/health/**
+          filters:
+            - name: RequestRateLimiter
+              args:
+                redis-rate-limiter.replenishRate: 50
+                redis-rate-limiter.burstCapacity: 100
+                redis-rate-limiter.requestedTokens: 1
+
+  # Redis Configuration for rate limiting
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:redis_password}
+      timeout: 2000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+
+  # Security Configuration
+  security:
+    user:
+      name: gateway-admin
+      password: gateway123
+
+# Server Configuration
+server:
+  port: ${SERVER_PORT:8096}
+  servlet:
+    context-path: /
+
+# Management & Monitoring
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus,gateway
+  endpoint:
+    health:
+      show-details: when-authorized
+    gateway:
+      enabled: true
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+
+# Application Specific Configuration
+app:
+  jwt:
+    secret: ${JWT_SECRET:myVerySecureSecretKeyThatIs256BitsLongForHMACAlgorithms1234567890}
+    expiration: ${JWT_EXPIRATION:3600000}
+    refresh-expiration: ${JWT_REFRESH_EXPIRATION:604800000}
+  
+  gateway:
+    # Rate limiting configuration
+    rate-limit:
+      default-replenish-rate: 10
+      default-burst-capacity: 20
+      admin-replenish-rate: 50
+      admin-burst-capacity: 100
+    
+    # Circuit breaker configuration
+    circuit-breaker:
+      failure-threshold: 5
+      timeout: 3s
+      recovery-timeout: 30s
+    
+    # Retry configuration
+    retry:
+      max-attempts: 3
+      backoff-duration: 100ms
+
+# Logging Configuration
+logging:
+  level:
+    com.parinaama.gateway: ${LOG_LEVEL:INFO}
+    org.springframework.cloud.gateway: ${GATEWAY_LOG_LEVEL:INFO}
+    org.springframework.security: ${SECURITY_LOG_LEVEL:WARN}
+  pattern:
+    console: '%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level [%logger{36}] [%X{requestId}] - %msg%n'
+    file: '%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level [%logger{36}] [%X{requestId}] - %msg%n'
+
+---
+# Development Profile
+spring:
+  config:
+    activate:
+      on-profile: dev
+  
+  cloud:
+    gateway:
+      # CORS is handled by Spring Security configuration
+      # Removing duplicate CORS configuration to avoid header conflicts
+  
+  # Redis configuration for development
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: redis_password
+
+logging:
+  level:
+    com.parinaama.gateway: DEBUG
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.web: DEBUG
+
+---
+# Production Profile
+spring:
+  config:
+    activate:
+      on-profile: prod
+  
+  # Stricter CORS for production
+  cloud:
+    gateway:
+      globalcors:
+        corsConfigurations:
+          '[/**]':
+            allowedOrigins:
+              - "https://admin.parinaama.com"
+              - "https://connect.parinaama.com"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowedHeaders:
+              - "Authorization"
+              - "Content-Type"
+              - "X-Requested-With"
+            allowCredentials: true
+            maxAge: 3600
+
+logging:
+  level:
+    com.parinaama.gateway: WARN
+    root: WARN

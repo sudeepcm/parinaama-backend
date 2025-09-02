@@ -1,0 +1,913 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.parinaama:core-platform-service >-----------------
+[INFO] Building Core Platform Service 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.0:run (default-cli) > test-compile @ core-platform-service >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ core-platform-service ---
+[INFO] Copying 16 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ core-platform-service ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ core-platform-service ---
+[INFO] skip non existing resourceDirectory C:\Sudeep\External\Parinaama\Development\parinaama-backend\services\core-platform-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ core-platform-service ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.0:run (default-cli) < test-compile @ core-platform-service <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.0:run (default-cli) @ core-platform-service ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-08-30 20:35:42.281 [main] INFO  [c.p.p.CorePlatformServiceApplication] - Starting CorePlatformServiceApplication using Java 21.0.8 with PID 47840 (C:\Sudeep\External\Parinaama\Development\parinaama-backend\services\core-platform-service\target\classes started by sudee in C:\Sudeep\External\Parinaama\Development\parinaama-backend\services\core-platform-service)
+2025-08-30 20:35:42.282 [main] DEBUG [c.p.p.CorePlatformServiceApplication] - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-30 20:35:42.283 [main] INFO  [c.p.p.CorePlatformServiceApplication] - The following 1 profile is active: "dev"
+2025-08-30 20:35:42.736 [main] INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-30 20:35:42.737 [main] INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-30 20:35:42.815 [main] INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 75 ms. Found 8 JPA repository interfaces.
+2025-08-30 20:35:43.043 [main] INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-08-30 20:35:43.043 [main] INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-08-30 20:35:43.059 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.BookingUnitRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.BusinessTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.ConsentLetterTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.DocumentRequiredRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.DynamicFieldRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.PolicyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.ServicePropertyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationExtensionSupport] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.parinaama.platform.repository.ServiceTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-08-30 20:35:43.060 [main] INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2025-08-30 20:35:43.245 [main] INFO  [o.s.cloud.context.scope.GenericScope] - BeanFactory id=45edb008-17dd-3e42-a8c2-e88dcc7ad49e
+2025-08-30 20:35:43.465 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$LoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$LoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2025-08-30 20:35:43.468 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.loadbalancer.config.BlockingLoadBalancerClientAutoConfiguration' of type [org.springframework.cloud.loadbalancer.config.BlockingLoadBalancerClientAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.470 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.loadbalancer.config.LoadBalancerAutoConfiguration' of type [org.springframework.cloud.loadbalancer.config.LoadBalancerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.475 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.477 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.478 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda/0x0000021cdb50d340] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.480 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.485 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'spring.cloud.loadbalancer-org.springframework.cloud.client.loadbalancer.LoadBalancerClientsProperties' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerClientsProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.489 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'default.org.springframework.cloud.loadbalancer.config.LoadBalancerAutoConfiguration.LoadBalancerClientSpecification' of type [org.springframework.cloud.loadbalancer.annotation.LoadBalancerClientSpecification] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.492 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'default.org.springframework.cloud.loadbalancer.config.BlockingLoadBalancerClientAutoConfiguration.LoadBalancerClientSpecification' of type [org.springframework.cloud.loadbalancer.annotation.LoadBalancerClientSpecification] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.493 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'loadBalancerClientFactory' of type [org.springframework.cloud.loadbalancer.support.LoadBalancerClientFactory] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.498 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'blockingLoadBalancerClient' of type [org.springframework.cloud.loadbalancer.blocking.client.BlockingLoadBalancerClient] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.505 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'loadBalancerServiceInstanceCookieTransformer' of type [org.springframework.cloud.loadbalancer.core.LoadBalancerServiceInstanceCookieTransformer] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.506 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'xForwarderHeadersTransformer' of type [org.springframework.cloud.loadbalancer.blocking.XForwardedHeadersTransformer] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.507 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.509 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'loadBalancerRequestFactory' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerRequestFactory] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.510 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'loadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.511 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2025-08-30 20:35:43.514 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.515 [main] WARN  [o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker] - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2025-08-30 20:35:43.703 [main] INFO  [o.s.b.w.e.tomcat.TomcatWebServer] - Tomcat initialized with port 8082 (http)
+2025-08-30 20:35:43.707 [main] INFO  [o.a.catalina.core.StandardService] - Starting service [Tomcat]
+2025-08-30 20:35:43.708 [main] INFO  [o.a.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-30 20:35:43.760 [main] INFO  [o.a.c.c.C.[.[.[/core-platform]] - Initializing Spring embedded WebApplicationContext
+2025-08-30 20:35:43.761 [main] INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] - Root WebApplicationContext: initialization completed in 1445 ms
+2025-08-30 20:35:43.901 [main] DEBUG [o.s.w.f.ServerHttpObservationFilter] - Filter 'webMvcObservationFilter' configured for use
+2025-08-30 20:35:43.901 [main] DEBUG [c.p.p.s.GatewayAuthenticationFilter] - Filter 'gatewayAuthenticationFilter' configured for use
+2025-08-30 20:35:43.910 [main] INFO  [c.p.common.config.DatabaseConfig] - Configuring database connection to: jdbc:postgresql://localhost:5432/parinaama_core
+2025-08-30 20:35:43.989 [main] INFO  [o.h.jpa.internal.util.LogHelper] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-30 20:35:44.013 [main] INFO  [org.hibernate.Version] - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-30 20:35:44.031 [main] INFO  [o.h.c.i.RegionFactoryInitiator] - HHH000026: Second-level cache disabled
+2025-08-30 20:35:44.133 [main] INFO  [o.s.o.j.p.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-30 20:35:44.145 [main] INFO  [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+2025-08-30 20:35:44.228 [main] INFO  [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@10660795
+2025-08-30 20:35:44.228 [main] INFO  [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+2025-08-30 20:35:44.244 [main] WARN  [org.hibernate.orm.deprecation] - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-30 20:35:45.019 [main] INFO  [o.h.e.t.j.p.i.JtaPlatformInitiator] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    alter table if exists auth_schema.role_permissions 
+       drop constraint if exists FKegdk29eiy7mdtefy5c7eirr6e
+Hibernate: 
+    alter table if exists auth_schema.role_permissions 
+       drop constraint if exists FKn5fotdgk8d1xvo8nav9uv3muc
+Hibernate: 
+    alter table if exists auth_schema.user_roles 
+       drop constraint if exists FKh8ciramu9cc9q3qcqiv4ue8a6
+Hibernate: 
+    alter table if exists auth_schema.user_roles 
+       drop constraint if exists FKhfh9dx7w3ubf1co1vdev94g3f
+Hibernate: 
+    drop table if exists auth_schema.permissions cascade
+Hibernate: 
+    drop table if exists auth_schema.role_permissions cascade
+Hibernate: 
+    drop table if exists auth_schema.roles cascade
+Hibernate: 
+    drop table if exists auth_schema.user_roles cascade
+Hibernate: 
+    drop table if exists auth_schema.users cascade
+Hibernate: 
+    alter table if exists core_schema.bank_accounts 
+       drop constraint if exists FK4tg44vil79fmygurqtwbooy0w
+Hibernate: 
+    alter table if exists core_schema.business_template_description_translations 
+       drop constraint if exists FK2sh735onvf8ji7ae1qfrb8bs0
+Hibernate: 
+    alter table if exists core_schema.business_template_required_documents 
+       drop constraint if exists FKqq8pgxn381we8oinjix8w0x75
+Hibernate: 
+    alter table if exists core_schema.business_template_service_types 
+       drop constraint if exists FKgt836fwhewa8qltqavvn4jpxf
+Hibernate: 
+    alter table if exists core_schema.business_template_supported_services 
+       drop constraint if exists FK12f6ddo9oxq5f94c1t63pil5g
+Hibernate: 
+    alter table if exists core_schema.business_template_translations 
+       drop constraint if exists FKcfycoc2632hnwyguw8hh2qjtg
+Hibernate: 
+    alter table if exists core_schema.custom_field_allowed_file_types 
+       drop constraint if exists FKowdt2l64abvpajl6sk9daxgig
+Hibernate: 
+    alter table if exists core_schema.custom_field_help_text_translations 
+       drop constraint if exists FKqm0it5h9rkftp1q8q5alkwqtj
+Hibernate: 
+    alter table if exists core_schema.custom_field_name_translations 
+       drop constraint if exists FKm91sblisbtrn8p4c2ci1c7eei
+Hibernate: 
+    alter table if exists core_schema.custom_field_options 
+       drop constraint if exists FKmpck8khsjj3klwl0buxey9jwd
+Hibernate: 
+    alter table if exists core_schema.custom_fields 
+       drop constraint if exists FKbyk62ukxmm515ikdh6vk1itjp
+Hibernate: 
+    alter table if exists core_schema.registration_status_history 
+       drop constraint if exists FK2qcogqowk8u75ey95u9vuvxmc
+Hibernate: 
+    alter table if exists core_schema.service_template_booking_units 
+       drop constraint if exists FKcj34oo5h3uf5x65mbnbeitqd9
+Hibernate: 
+    alter table if exists core_schema.service_template_document_requirements 
+       drop constraint if exists FKtmna1wleebqw58uo6xq7qgm22
+Hibernate: 
+    drop table if exists core_schema.bank_accounts cascade
+Hibernate: 
+    drop table if exists core_schema.booking_units cascade
+Hibernate: 
+    drop table if exists core_schema.business_template_description_translations cascade
+Hibernate: 
+    drop table if exists core_schema.business_template_required_documents cascade
+Hibernate: 
+    drop table if exists core_schema.business_template_service_types cascade
+Hibernate: 
+    drop table if exists core_schema.business_template_supported_services cascade
+Hibernate: 
+    drop table if exists core_schema.business_template_translations cascade
+Hibernate: 
+    drop table if exists core_schema.business_templates cascade
+Hibernate: 
+    drop table if exists core_schema.consent_letter_templates cascade
+Hibernate: 
+    drop table if exists core_schema.custom_field_allowed_file_types cascade
+Hibernate: 
+    drop table if exists core_schema.custom_field_help_text_translations cascade
+Hibernate: 
+    drop table if exists core_schema.custom_field_name_translations cascade
+Hibernate: 
+    drop table if exists core_schema.custom_field_options cascade
+Hibernate: 
+    drop table if exists core_schema.custom_fields cascade
+Hibernate: 
+    drop table if exists core_schema.document_requirements cascade
+Hibernate: 
+    drop table if exists core_schema.dynamic_fields cascade
+Hibernate: 
+    drop table if exists core_schema.enterprise_registrations cascade
+2025-08-30 20:35:45.144 [main] WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] - SQL Warning Code: 0, SQLState: 00000
+2025-08-30 20:35:45.144 [main] WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] - drop cascades to constraint fk8e5cultkuwjdqgfkunfm82m3j on table files_schema.documents
+Hibernate: 
+    drop table if exists core_schema.policies cascade
+Hibernate: 
+    drop table if exists core_schema.registration_status_history cascade
+Hibernate: 
+    drop table if exists core_schema.service_properties cascade
+Hibernate: 
+    drop table if exists core_schema.service_template_booking_units cascade
+Hibernate: 
+    drop table if exists core_schema.service_template_document_requirements cascade
+Hibernate: 
+    drop table if exists core_schema.service_templates cascade
+Hibernate: 
+    alter table if exists files_schema.documents 
+       drop constraint if exists FK8e5cultkuwjdqgfkunfm82m3j
+2025-08-30 20:35:45.161 [main] WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] - SQL Warning Code: 0, SQLState: 00000
+2025-08-30 20:35:45.161 [main] WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] - constraint "fk8e5cultkuwjdqgfkunfm82m3j" of relation "documents" does not exist, skipping
+Hibernate: 
+    drop table if exists files_schema.documents cascade
+Hibernate: 
+    create table auth_schema.permissions (
+        is_deleted boolean not null,
+        is_system_permission boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        action varchar(255) not null,
+        created_by varchar(255),
+        description varchar(255),
+        name varchar(255) not null unique,
+        permission_type varchar(255) not null check (permission_type in ('ADMIN','ENTERPRISE','SYSTEM')),
+        resource varchar(255) not null,
+        updated_by varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table auth_schema.role_permissions (
+        permission_id uuid not null,
+        role_id uuid not null,
+        primary key (permission_id, role_id)
+    )
+Hibernate: 
+    create table auth_schema.roles (
+        is_deleted boolean not null,
+        is_system_role boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        created_by varchar(255),
+        description varchar(255),
+        name varchar(255) not null unique,
+        role_type varchar(255) not null check (role_type in ('ADMIN','ENTERPRISE','SYSTEM')),
+        tenant_id varchar(255),
+        updated_by varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table auth_schema.user_roles (
+        role_id uuid not null,
+        user_id uuid not null,
+        primary key (role_id, user_id)
+    )
+Hibernate: 
+    create table auth_schema.users (
+        email_verified boolean,
+        failed_login_attempts integer,
+        is_deleted boolean not null,
+        mobile_verified boolean,
+        account_locked_until timestamp(6),
+        created_at timestamp(6) not null,
+        last_login_at timestamp(6),
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        created_by varchar(255),
+        email varchar(255) not null unique,
+        full_name varchar(255) not null,
+        mobile varchar(255),
+        password_hash varchar(255) not null,
+        preferred_language varchar(255),
+        status varchar(255) not null check (status in ('ACTIVE','INACTIVE','SUSPENDED','EXPIRED','PENDING_VERIFICATION')),
+        tenant_id varchar(255),
+        updated_by varchar(255),
+        user_type varchar(255) not null check (user_type in ('ADMIN','ENTERPRISE','SYSTEM')),
+        username varchar(255) not null unique,
+        whatsapp varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.bank_accounts (
+        is_deleted boolean not null,
+        is_primary boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        registration_id uuid,
+        account_holder_name varchar(255) not null,
+        account_number varchar(255) not null,
+        bank_name varchar(255) not null,
+        branch_name varchar(255),
+        created_by varchar(255),
+        ifsc_code varchar(255) not null,
+        service_name varchar(255) not null,
+        service_template_id varchar(255) not null,
+        updated_by varchar(255),
+        verification_notes varchar(255),
+        verification_status varchar(255) check (verification_status in ('PENDING','VERIFIED','FAILED','REJECTED')),
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.booking_units (
+        is_deleted boolean not null,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        created_by varchar(255),
+        description varchar(255),
+        name varchar(255) not null,
+        status varchar(255) check (status in ('ACTIVE','INACTIVE')),
+        unit_type varchar(255) not null,
+        updated_by varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.business_template_description_translations (
+        business_template_id uuid not null,
+        translated_description varchar(1000),
+        language_code varchar(255) not null,
+        primary key (business_template_id, language_code)
+    )
+Hibernate: 
+    create table core_schema.business_template_required_documents (
+        business_template_id uuid not null,
+        document_type varchar(255)
+    )
+Hibernate: 
+    create table core_schema.business_template_service_types (
+        business_template_id uuid not null,
+        service_type varchar(255)
+    )
+Hibernate: 
+    create table core_schema.business_template_supported_services (
+        business_template_id uuid not null,
+        service_template_id varchar(255)
+    )
+Hibernate: 
+    create table core_schema.business_template_translations (
+        business_template_id uuid not null,
+        language_code varchar(255) not null,
+        translated_name varchar(255),
+        primary key (business_template_id, language_code)
+    )
+Hibernate: 
+    create table core_schema.business_templates (
+        auto_approve_threshold integer,
+        display_order integer,
+        is_active boolean,
+        is_deleted boolean not null,
+        max_bank_accounts integer,
+        min_bank_accounts integer,
+        requires_bank_account boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        approval_workflow_id varchar(255),
+        category varchar(255) not null,
+        color_scheme varchar(255),
+        created_by varchar(255),
+        description varchar(255),
+        icon varchar(255),
+        name varchar(255) not null,
+        updated_by varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.consent_letter_templates (
+        is_deleted boolean not null,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        created_by varchar(255),
+        description varchar(255),
+        language varchar(255) not null,
+        name varchar(255) not null,
+        status varchar(255) check (status in ('DRAFT','ACTIVE','INACTIVE','ARCHIVED','PENDING_APPROVAL')),
+        template_type varchar(255) not null check (template_type in ('SERVICE_AGREEMENT','TERMS_CONDITIONS','PRIVACY_POLICY','LIABILITY_WAIVER','CONSENT_FORM','DATA_PROCESSING','PHOTO_CONSENT','CUSTOM')),
+        template_version varchar(255),
+        updated_by varchar(255),
+        content jsonb not null,
+        legal_compliance jsonb,
+        metadata jsonb,
+        otp_approval_config jsonb,
+        translations jsonb,
+        usage_analytics jsonb,
+        variable_configuration jsonb,
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.custom_field_allowed_file_types (
+        custom_field_id uuid not null,
+        file_type varchar(255)
+    )
+Hibernate: 
+    create table core_schema.custom_field_help_text_translations (
+        custom_field_id uuid not null,
+        translated_help_text varchar(1000),
+        language_code varchar(255) not null,
+        primary key (custom_field_id, language_code)
+    )
+Hibernate: 
+    create table core_schema.custom_field_name_translations (
+        custom_field_id uuid not null,
+        language_code varchar(255) not null,
+        translated_name varchar(255),
+        primary key (custom_field_id, language_code)
+    )
+Hibernate: 
+    create table core_schema.custom_field_options (
+        is_default boolean,
+        is_disabled boolean,
+        option_order integer not null,
+        custom_field_id uuid not null,
+        option_description varchar(255),
+        option_group varchar(255),
+        option_label varchar(255) not null,
+        option_value varchar(255) not null,
+        primary key (option_order, custom_field_id)
+    )
+Hibernate: 
+    create table core_schema.custom_fields (
+        display_order integer,
+        is_deleted boolean not null,
+        is_required boolean,
+        max_file_size_mb integer,
+        max_files integer,
+        max_length integer,
+        max_value float(53),
+        min_length integer,
+        min_value float(53),
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        business_template_id uuid,
+        id uuid not null,
+        conditional_field_key varchar(255),
+        conditional_operator varchar(255) check (conditional_operator in ('EQUALS','NOT_EQUALS','CONTAINS','NOT_CONTAINS','GREATER_THAN','LESS_THAN','IS_EMPTY','IS_NOT_EMPTY')),
+        conditional_value varchar(255),
+        created_by varchar(255),
+        default_value varchar(255),
+        description varchar(255),
+        field_key varchar(255) not null,
+        field_name varchar(255) not null,
+        field_type varchar(255) not null check (field_type in ('TEXT','TEXTAREA','NUMBER','EMAIL','PHONE','URL','DROPDOWN','MULTI_SELECT','RADIO','CHECKBOX','DATE','TIME','DATETIME','MONTH','FILE_UPLOAD','IMAGE_UPLOAD','SIGNATURE')),
+        help_text varchar(255),
+        placeholder_text varchar(255),
+        updated_by varchar(255),
+        validation_message varchar(255),
+        validation_pattern varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.document_requirements (
+        is_deleted boolean not null,
+        required boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        category varchar(255) check (category in ('CUSTOMER','BUSINESS','SERVICE_SPECIFIC')),
+        created_by varchar(255),
+        description varchar(255),
+        document_type varchar(255) not null check (document_type in ('IDENTITY','ADDRESS','BUSINESS','FINANCIAL','OTHER')),
+        name varchar(255) not null,
+        updated_by varchar(255),
+        compliance jsonb,
+        display jsonb,
+        file_validation jsonb,
+        usage_rules jsonb,
+        verification jsonb,
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.dynamic_fields (
+        display_order integer,
+        is_deleted boolean not null,
+        required boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        created_by varchar(255),
+        description varchar(255),
+        field_type varchar(255) not null check (field_type in ('TEXT','EMAIL','PHONE','NUMBER','DROPDOWN','RADIO','CHECKBOX','DATE','TIME','FILE','TEXTAREA','ADDRESS','SIGNATURE')),
+        group_id varchar(255),
+        label varchar(255) not null,
+        name varchar(255) not null,
+        placeholder varchar(255),
+        updated_by varchar(255),
+        conditional jsonb,
+        config jsonb,
+        default_value jsonb,
+        options jsonb,
+        validation jsonb,
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.enterprise_registrations (
+        communication_consent boolean,
+        completion_percentage integer,
+        information_accuracy_confirmed boolean,
+        is_deleted boolean not null,
+        is_draft boolean,
+        service_agreement_accepted boolean,
+        terms_accepted boolean,
+        approved_at timestamp(6),
+        created_at timestamp(6) not null,
+        last_saved_at timestamp(6),
+        rejected_at timestamp(6),
+        submitted_at timestamp(6),
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        admin_notes varchar(255),
+        application_id varchar(255) not null unique,
+        approved_by varchar(255),
+        business_information TEXT,
+        business_name varchar(255) not null,
+        business_template_id varchar(255) not null,
+        contact_person varchar(255) not null,
+        created_by varchar(255),
+        current_step varchar(255) not null check (current_step in ('TEMPLATE','BUSINESS','BANK_DOCS','REVIEW')),
+        custom_field_values TEXT,
+        district varchar(255) not null,
+        email varchar(255),
+        landmark varchar(255),
+        mobile varchar(255) not null,
+        pin_code varchar(255) not null,
+        preferred_language varchar(255),
+        rejected_by varchar(255),
+        rejection_reason varchar(255),
+        state varchar(255) not null,
+        status varchar(255) not null check (status in ('DRAFT','SUBMITTED','UNDER_REVIEW','BANK_VERIFICATION','APPROVED','REJECTED','CANCELLED')),
+        street_address varchar(255) not null,
+        tenant_id varchar(255),
+        updated_by varchar(255),
+        village varchar(255) not null,
+        whatsapp varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.policies (
+        enabled boolean,
+        is_deleted boolean not null,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        created_by varchar(255),
+        description varchar(255),
+        name varchar(255) not null,
+        policy_type varchar(255) not null check (policy_type in ('CANCELLATION','FULFILLMENT')),
+        template_version varchar(255),
+        updated_by varchar(255),
+        cancellation_config jsonb,
+        fulfillment_config jsonb,
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.registration_status_history (
+        is_deleted boolean not null,
+        is_system_generated boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        registration_id uuid not null,
+        changed_by varchar(255),
+        created_by varchar(255),
+        description varchar(255),
+        from_status varchar(255) check (from_status in ('DRAFT','SUBMITTED','UNDER_REVIEW','BANK_VERIFICATION','APPROVED','REJECTED','CANCELLED')),
+        notes varchar(255),
+        to_status varchar(255) not null check (to_status in ('DRAFT','SUBMITTED','UNDER_REVIEW','BANK_VERIFICATION','APPROVED','REJECTED','CANCELLED')),
+        updated_by varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.service_properties (
+        is_deleted boolean not null,
+        order_index integer,
+        required boolean,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        category varchar(255) check (category in ('CORE','PRICING','SPECIFICATIONS','CUSTOMER','QUALITY','CUSTOMIZATION','LOCATION','SCHEDULING','LEGAL','MARKETING')),
+        created_by varchar(255),
+        description varchar(255),
+        label varchar(255) not null,
+        name varchar(255) not null unique,
+        property_type varchar(255) not null check (property_type in ('TEXT','TEXTAREA','NUMBER','BOOLEAN','EMAIL','PHONE','URL','PASSWORD','SELECT','MULTI_SELECT','RADIO','CHECKBOX','DATE','TIME','DATETIME','NUMBER_RANGE','CURRENCY','IMAGE','IMAGE_ARRAY','FILE','FILE_ARRAY','ADDRESS','COLOR','JSON','TEXT_ARRAY','RATING','SLIDER','TAGS')),
+        status varchar(255) check (status in ('ACTIVE','INACTIVE','DEPRECATED')),
+        updated_by varchar(255),
+        conditional_logic jsonb,
+        default_value jsonb,
+        metadata jsonb,
+        type_config jsonb,
+        ui_config jsonb,
+        validation_rules jsonb,
+        primary key (id)
+    )
+Hibernate: 
+    create table core_schema.service_template_booking_units (
+        service_template_id uuid not null,
+        booking_unit_id varchar(255)
+    )
+Hibernate: 
+    create table core_schema.service_template_document_requirements (
+        service_template_id uuid not null,
+        document_required_id varchar(255)
+    )
+Hibernate: 
+    create table core_schema.service_templates (
+        is_deleted boolean not null,
+        created_at timestamp(6) not null,
+        updated_at timestamp(6) not null,
+        version bigint,
+        id uuid not null,
+        cancellation_policy_id varchar(255),
+        consent_letter_template_id varchar(255),
+        created_by varchar(255),
+        description varchar(255),
+        fulfillment_policy_id varchar(255),
+        name varchar(255) not null,
+        status varchar(255) check (status in ('DRAFT','ACTIVE','INACTIVE','ARCHIVED')),
+        template_version varchar(255),
+        updated_by varchar(255),
+        analytics jsonb,
+        configuration jsonb,
+        field_configuration jsonb,
+        metadata jsonb,
+        service_properties jsonb,
+        validation_rules jsonb,
+        primary key (id)
+    )
+Hibernate: 
+    create table files_schema.documents (
+        is_deleted boolean not null,
+        is_encrypted boolean,
+        is_required boolean,
+        created_at timestamp(6) not null,
+        file_size bigint,
+        updated_at timestamp(6) not null,
+        uploaded_at timestamp(6),
+        verified_at timestamp(6),
+        version bigint,
+        id uuid not null,
+        registration_id uuid,
+        content_type varchar(255),
+        created_by varchar(255),
+        document_type varchar(255) not null,
+        file_hash varchar(255),
+        file_name varchar(255) not null,
+        file_url varchar(255),
+        service_name varchar(255) not null,
+        service_template_id varchar(255) not null,
+        status varchar(255) check (status in ('PENDING','UPLOADED','VERIFIED','REJECTED')),
+        storage_bucket varchar(255),
+        storage_path varchar(255),
+        thumbnail_url varchar(255),
+        updated_by varchar(255),
+        verification_notes varchar(255),
+        verification_status varchar(255) check (verification_status in ('PENDING','APPROVED','REJECTED','REQUIRES_REUPLOAD')),
+        verified_by varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists auth_schema.role_permissions 
+       add constraint FKegdk29eiy7mdtefy5c7eirr6e 
+       foreign key (permission_id) 
+       references auth_schema.permissions
+Hibernate: 
+    alter table if exists auth_schema.role_permissions 
+       add constraint FKn5fotdgk8d1xvo8nav9uv3muc 
+       foreign key (role_id) 
+       references auth_schema.roles
+Hibernate: 
+    alter table if exists auth_schema.user_roles 
+       add constraint FKh8ciramu9cc9q3qcqiv4ue8a6 
+       foreign key (role_id) 
+       references auth_schema.roles
+Hibernate: 
+    alter table if exists auth_schema.user_roles 
+       add constraint FKhfh9dx7w3ubf1co1vdev94g3f 
+       foreign key (user_id) 
+       references auth_schema.users
+Hibernate: 
+    alter table if exists core_schema.bank_accounts 
+       add constraint FK4tg44vil79fmygurqtwbooy0w 
+       foreign key (registration_id) 
+       references core_schema.enterprise_registrations
+Hibernate: 
+    alter table if exists core_schema.business_template_description_translations 
+       add constraint FK2sh735onvf8ji7ae1qfrb8bs0 
+       foreign key (business_template_id) 
+       references core_schema.business_templates
+Hibernate: 
+    alter table if exists core_schema.business_template_required_documents 
+       add constraint FKqq8pgxn381we8oinjix8w0x75 
+       foreign key (business_template_id) 
+       references core_schema.business_templates
+Hibernate: 
+    alter table if exists core_schema.business_template_service_types 
+       add constraint FKgt836fwhewa8qltqavvn4jpxf 
+       foreign key (business_template_id) 
+       references core_schema.business_templates
+Hibernate: 
+    alter table if exists core_schema.business_template_supported_services 
+       add constraint FK12f6ddo9oxq5f94c1t63pil5g 
+       foreign key (business_template_id) 
+       references core_schema.business_templates
+Hibernate: 
+    alter table if exists core_schema.business_template_translations 
+       add constraint FKcfycoc2632hnwyguw8hh2qjtg 
+       foreign key (business_template_id) 
+       references core_schema.business_templates
+Hibernate: 
+    alter table if exists core_schema.custom_field_allowed_file_types 
+       add constraint FKowdt2l64abvpajl6sk9daxgig 
+       foreign key (custom_field_id) 
+       references core_schema.custom_fields
+Hibernate: 
+    alter table if exists core_schema.custom_field_help_text_translations 
+       add constraint FKqm0it5h9rkftp1q8q5alkwqtj 
+       foreign key (custom_field_id) 
+       references core_schema.custom_fields
+Hibernate: 
+    alter table if exists core_schema.custom_field_name_translations 
+       add constraint FKm91sblisbtrn8p4c2ci1c7eei 
+       foreign key (custom_field_id) 
+       references core_schema.custom_fields
+Hibernate: 
+    alter table if exists core_schema.custom_field_options 
+       add constraint FKmpck8khsjj3klwl0buxey9jwd 
+       foreign key (custom_field_id) 
+       references core_schema.custom_fields
+Hibernate: 
+    alter table if exists core_schema.custom_fields 
+       add constraint FKbyk62ukxmm515ikdh6vk1itjp 
+       foreign key (business_template_id) 
+       references core_schema.business_templates
+Hibernate: 
+    alter table if exists core_schema.registration_status_history 
+       add constraint FK2qcogqowk8u75ey95u9vuvxmc 
+       foreign key (registration_id) 
+       references core_schema.enterprise_registrations
+Hibernate: 
+    alter table if exists core_schema.service_template_booking_units 
+       add constraint FKcj34oo5h3uf5x65mbnbeitqd9 
+       foreign key (service_template_id) 
+       references core_schema.service_templates
+Hibernate: 
+    alter table if exists core_schema.service_template_document_requirements 
+       add constraint FKtmna1wleebqw58uo6xq7qgm22 
+       foreign key (service_template_id) 
+       references core_schema.service_templates
+Hibernate: 
+    alter table if exists files_schema.documents 
+       add constraint FK8e5cultkuwjdqgfkunfm82m3j 
+       foreign key (registration_id) 
+       references core_schema.enterprise_registrations
+2025-08-30 20:35:45.431 [main] INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-30 20:35:45.628 [main] INFO  [o.s.d.j.r.query.QueryEnhancerFactory] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-30 20:35:46.772 [main] WARN  [o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext] - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration': Unsatisfied dependency expressed through method 'setFilterChains' parameter 0: Error creating bean with name 'gatewaySecurityFilterChain' defined in class path resource [com/parinaama/platform/config/GatewaySecurityConfig.class]: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'gatewaySecurityFilterChain' threw exception with message: Error creating bean with name 'mvcHandlerMappingIntrospector' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Error creating bean with name 'requestMappingHandlerMapping' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Ambiguous mapping. Cannot map 'templateController' method 
+com.parinaama.platform.controller.TemplateController#getPolicy(UUID)
+to {GET [/api/v1/policies/{id}]}: There is already 'policyController' bean method
+com.parinaama.platform.controller.PolicyController#getPolicyById(UUID) mapped.
+2025-08-30 20:35:46.773 [main] INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-30 20:35:46.773 [main] INFO  [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+2025-08-30 20:35:46.775 [main] INFO  [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
+2025-08-30 20:35:46.777 [main] INFO  [o.a.catalina.core.StandardService] - Stopping service [Tomcat]
+2025-08-30 20:35:46.789 [main] INFO  [o.s.b.a.l.ConditionEvaluationReportLogger] - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-30 20:35:46.799 [main] ERROR [o.s.boot.SpringApplication] - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration': Unsatisfied dependency expressed through method 'setFilterChains' parameter 0: Error creating bean with name 'gatewaySecurityFilterChain' defined in class path resource [com/parinaama/platform/config/GatewaySecurityConfig.class]: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'gatewaySecurityFilterChain' threw exception with message: Error creating bean with name 'mvcHandlerMappingIntrospector' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Error creating bean with name 'requestMappingHandlerMapping' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Ambiguous mapping. Cannot map 'templateController' method 
+com.parinaama.platform.controller.TemplateController#getPolicy(UUID)
+to {GET [/api/v1/policies/{id}]}: There is already 'policyController' bean method
+com.parinaama.platform.controller.PolicyController#getPolicyById(UUID) mapped.
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredMethodElement.resolveMethodArguments(AutowiredAnnotationBeanPostProcessor.java:880)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredMethodElement.inject(AutowiredAnnotationBeanPostProcessor.java:833)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:145)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:493)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1420)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:973)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:946)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:616)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at com.parinaama.platform.CorePlatformServiceApplication.main(CorePlatformServiceApplication.java:23)
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'gatewaySecurityFilterChain' defined in class path resource [com/parinaama/platform/config/GatewaySecurityConfig.class]: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'gatewaySecurityFilterChain' threw exception with message: Error creating bean with name 'mvcHandlerMappingIntrospector' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Error creating bean with name 'requestMappingHandlerMapping' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Ambiguous mapping. Cannot map 'templateController' method 
+com.parinaama.platform.controller.TemplateController#getPolicy(UUID)
+to {GET [/api/v1/policies/{id}]}: There is already 'policyController' bean method
+com.parinaama.platform.controller.PolicyController#getPolicyById(UUID) mapped.
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:655)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:643)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1336)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1166)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.addCandidateEntry(DefaultListableBeanFactory.java:1687)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1651)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveMultipleBeanCollection(DefaultListableBeanFactory.java:1541)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveMultipleBeans(DefaultListableBeanFactory.java:1509)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1390)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1348)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredMethodElement.resolveMethodArguments(AutowiredAnnotationBeanPostProcessor.java:872)
+	... 20 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'gatewaySecurityFilterChain' threw exception with message: Error creating bean with name 'mvcHandlerMappingIntrospector' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Error creating bean with name 'requestMappingHandlerMapping' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Ambiguous mapping. Cannot map 'templateController' method 
+com.parinaama.platform.controller.TemplateController#getPolicy(UUID)
+to {GET [/api/v1/policies/{id}]}: There is already 'policyController' bean method
+com.parinaama.platform.controller.PolicyController#getPolicyById(UUID) mapped.
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:178)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:651)
+	... 37 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mvcHandlerMappingIntrospector' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Error creating bean with name 'requestMappingHandlerMapping' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Ambiguous mapping. Cannot map 'templateController' method 
+com.parinaama.platform.controller.TemplateController#getPolicy(UUID)
+to {GET [/api/v1/policies/{id}]}: There is already 'policyController' bean method
+com.parinaama.platform.controller.PolicyController#getPolicyById(UUID) mapped.
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1775)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:204)
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1179)
+	at org.springframework.security.config.annotation.web.AbstractRequestMatcherRegistry.createMvcMatchers(AbstractRequestMatcherRegistry.java:116)
+	at org.springframework.security.config.annotation.web.AbstractRequestMatcherRegistry.requestMatchers(AbstractRequestMatcherRegistry.java:207)
+	at org.springframework.security.config.annotation.web.AbstractRequestMatcherRegistry.requestMatchers(AbstractRequestMatcherRegistry.java:360)
+	at com.parinaama.platform.config.GatewaySecurityConfig.lambda$gatewaySecurityFilterChain$1(GatewaySecurityConfig.java:34)
+	at org.springframework.security.config.annotation.web.builders.HttpSecurity.authorizeHttpRequests(HttpSecurity.java:1467)
+	at com.parinaama.platform.config.GatewaySecurityConfig.gatewaySecurityFilterChain(GatewaySecurityConfig.java:32)
+	at com.parinaama.platform.config.GatewaySecurityConfig$$SpringCGLIB$$0.CGLIB$gatewaySecurityFilterChain$0(<generated>)
+	at com.parinaama.platform.config.GatewaySecurityConfig$$SpringCGLIB$$FastClass$$1.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invokeSuper(MethodProxy.java:258)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:331)
+	at com.parinaama.platform.config.GatewaySecurityConfig$$SpringCGLIB$$0.gatewaySecurityFilterChain(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:140)
+	... 38 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'requestMappingHandlerMapping' defined in class path resource [org/springframework/boot/autoconfigure/web/servlet/WebMvcAutoConfiguration$EnableWebMvcConfiguration.class]: Ambiguous mapping. Cannot map 'templateController' method 
+com.parinaama.platform.controller.TemplateController#getPolicy(UUID)
+to {GET [/api/v1/policies/{id}]}: There is already 'policyController' bean method
+com.parinaama.platform.controller.PolicyController#getPolicyById(UUID) mapped.
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1775)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeansOfType(DefaultListableBeanFactory.java:663)
+	at org.springframework.context.support.AbstractApplicationContext.getBeansOfType(AbstractApplicationContext.java:1327)
+	at org.springframework.beans.factory.BeanFactoryUtils.beansOfTypeIncludingAncestors(BeanFactoryUtils.java:368)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.initHandlerMappings(HandlerMappingIntrospector.java:130)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.afterPropertiesSet(HandlerMappingIntrospector.java:118)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1771)
+	... 59 common frames omitted
+Caused by: java.lang.IllegalStateException: Ambiguous mapping. Cannot map 'templateController' method 
+com.parinaama.platform.controller.TemplateController#getPolicy(UUID)
+to {GET [/api/v1/policies/{id}]}: There is already 'policyController' bean method
+com.parinaama.platform.controller.PolicyController#getPolicyById(UUID) mapped.
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping$MappingRegistry.validateMethodMapping(AbstractHandlerMethodMapping.java:667)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping$MappingRegistry.register(AbstractHandlerMethodMapping.java:633)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.registerHandlerMethod(AbstractHandlerMethodMapping.java:331)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping.registerHandlerMethod(RequestMappingHandlerMapping.java:486)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping.registerHandlerMethod(RequestMappingHandlerMapping.java:79)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lambda$detectHandlerMethods$2(AbstractHandlerMethodMapping.java:298)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:986)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.detectHandlerMethods(AbstractHandlerMethodMapping.java:296)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.processCandidateBean(AbstractHandlerMethodMapping.java:265)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.initHandlerMethods(AbstractHandlerMethodMapping.java:224)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.afterPropertiesSet(AbstractHandlerMethodMapping.java:212)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping.afterPropertiesSet(RequestMappingHandlerMapping.java:233)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1822)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1771)
+	... 72 common frames omitted
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.516 s
+[INFO] Finished at: 2025-08-30T20:35:46+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.0:run (default-cli) on project core-platform-service: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
